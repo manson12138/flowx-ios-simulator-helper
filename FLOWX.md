@@ -6,4 +6,4 @@ FlowX 可安装插件位于内层目录 `flowx-ios-simulator-helper/`，该目�
 
 节点的项目目录优先取节点 `cwd`，其次取页面保存的默认项目目录，最后取 FlowX 主机进程当前目录。设置保存在 FlowX 插件存储中，节点在下一次执行时读取新值。截图只返回本机文件路径与元数据，不把图片作为模型附件返回。
 
-安装、功能范围和与上游的差异见内层目录的 [README](flowx-ios-simulator-helper/README.md)。源码交付未执行 FlowX 安装、节点检查、构建或真实模拟器操作；可在 FlowX 源码检出目录运行 `pnpm flowx plugin check <内层目录>`，安装后在页面点击「检测环境」核对本机 Xcode 与模拟器状态。
+安装、功能范围和与上游的差异见内层目录的 [README](flowx-ios-simulator-helper/README.md)。已在 FlowX 源码检出目录通过 `node packages/host/src/cli.ts plugin check` 和 `plugin test` 核对语法、清单、21 个节点与 4 条路由注册，并单独验证设置读写、版本冲突和 `ios.discoverProject` 节点。尚未执行 FlowX 安装、真实构建或模拟器操作；安装后可在页面点击「检测环境」核对本机 Xcode 与模拟器状态。
